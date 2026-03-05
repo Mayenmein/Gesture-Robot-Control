@@ -14,7 +14,7 @@ It enables robots to infer human intent using a standard webcam and a four‑cla
   - **Fist** → Stop/Grab  
   - **Palm** → Idle/Release  
   - **Point** → Move forward
-  
+
 - **Simple Python stack:** PyTorch, MediaPipe Tasks API, OpenCV and Pandas.
 - **Ready for ROS2 integration:** Gesture outputs can be mapped to robotics nodes.
 
@@ -23,7 +23,7 @@ It enables robots to infer human intent using a standard webcam and a four‑cla
 ## Installation
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Mayenmein/Gesture-Robot-Control
 cd Gesture-Robot-Control
 python -m venv venv          # optional but recommended
 venv\Scripts\activate        # Windows
